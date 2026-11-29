@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CatalogPredefinedItems" version="2.21">
+	<Item id="b87e5604-4fa4-47d9-b9fa-0964f41cb201">
+		<Name>ОсновнойСклад</Name>
+		<Code>000000002</Code>
+		<Description>Основной склад</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="db9df0d0-9475-470e-8f0d-b03efbdedfb4">
+		<Name>ОтделПродаж</Name>
+		<Code>000000001</Code>
+		<Description>Отдел продаж</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+</PredefinedData>

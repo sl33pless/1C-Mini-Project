@@ -1,0 +1,532 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<WindowOpeningMode>DontBlock</WindowOpeningMode>
+	<Group>Vertical</Group>
+	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<UsualGroup name="Группа1" id="8">
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="83"/>
+			<ChildItems>
+				<Table name="Список" id="1">
+					<Representation>List</Representation>
+					<CommandBarLocation>None</CommandBarLocation>
+					<DefaultItem>true</DefaultItem>
+					<RowSelectionMode>Cell</RowSelectionMode>
+					<InitialTreeView>ExpandTopLevel</InitialTreeView>
+					<EnableStartDrag>true</EnableStartDrag>
+					<FileDragMode>AsFile</FileDragMode>
+					<DataPath>Список</DataPath>
+					<RowPictureDataPath>Список.DefaultPicture</RowPictureDataPath>
+					<SearchStringLocation>None</SearchStringLocation>
+					<ViewStatusLocation>None</ViewStatusLocation>
+					<SearchControlLocation>None</SearchControlLocation>
+					<AutoRefresh>false</AutoRefresh>
+					<AutoRefreshPeriod>60</AutoRefreshPeriod>
+					<Period>
+						<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+						<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+						<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+					</Period>
+					<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+					<RestoreCurrentRow>false</RestoreCurrentRow>
+					<TopLevelParent xsi:nil="true"/>
+					<ShowRoot>true</ShowRoot>
+					<AllowRootChoice>false</AllowRootChoice>
+					<UpdateOnDataChange>Auto</UpdateOnDataChange>
+					<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+					<ContextMenu name="СписокКонтекстноеМеню" id="2"/>
+					<AutoCommandBar name="СписокКоманднаяПанель" id="3">
+						<Autofill>false</Autofill>
+					</AutoCommandBar>
+					<ExtendedTooltip name="СписокРасширеннаяПодсказка" id="84"/>
+					<SearchStringAddition name="СписокСтрокаПоиска" id="85">
+						<AdditionSource>
+							<Item>Список</Item>
+							<Type>SearchStringRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="СписокСтрокаПоискаКонтекстноеМеню" id="86"/>
+						<ExtendedTooltip name="СписокСтрокаПоискаРасширеннаяПодсказка" id="87"/>
+					</SearchStringAddition>
+					<ViewStatusAddition name="СписокСостояниеПросмотра" id="88">
+						<AdditionSource>
+							<Item>Список</Item>
+							<Type>ViewStatusRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="СписокСостояниеПросмотраКонтекстноеМеню" id="89"/>
+						<ExtendedTooltip name="СписокСостояниеПросмотраРасширеннаяПодсказка" id="90"/>
+					</ViewStatusAddition>
+					<SearchControlAddition name="СписокУправлениеПоиском" id="91">
+						<AdditionSource>
+							<Item>Список</Item>
+							<Type>SearchControl</Type>
+						</AdditionSource>
+						<ContextMenu name="СписокУправлениеПоискомКонтекстноеМеню" id="92"/>
+						<ExtendedTooltip name="СписокУправлениеПоискомРасширеннаяПодсказка" id="93"/>
+					</SearchControlAddition>
+					<Events>
+						<Event name="OnActivateRow">СписокПриАктивизацииСтроки</Event>
+					</Events>
+					<ChildItems>
+						<LabelField name="Дата" id="4">
+							<DataPath>Список.Date</DataPath>
+							<DefaultItem>true</DefaultItem>
+							<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+							<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="94"/>
+						</LabelField>
+						<LabelField name="Номер" id="6">
+							<DataPath>Список.Number</DataPath>
+							<ContextMenu name="НомерКонтекстноеМеню" id="7"/>
+							<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="96"/>
+						</LabelField>
+					</ChildItems>
+				</Table>
+				<UsualGroup name="Группа2" id="9">
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="106"/>
+					<ChildItems>
+						<Table name="ДвиженияОсн" id="10">
+							<CommandBarLocation>None</CommandBarLocation>
+							<RowSelectionMode>Cell</RowSelectionMode>
+							<EnableStartDrag>true</EnableStartDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>ДвиженияОсн</DataPath>
+							<RowPictureDataPath>ДвиженияОсн.DefaultPicture</RowPictureDataPath>
+							<SearchStringLocation>None</SearchStringLocation>
+							<ViewStatusLocation>None</ViewStatusLocation>
+							<SearchControlLocation>None</SearchControlLocation>
+							<AutoRefresh>false</AutoRefresh>
+							<AutoRefreshPeriod>60</AutoRefreshPeriod>
+							<Period>
+								<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+								<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+								<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+							</Period>
+							<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+							<RestoreCurrentRow>false</RestoreCurrentRow>
+							<TopLevelParent xsi:nil="true"/>
+							<ShowRoot>true</ShowRoot>
+							<AllowRootChoice>false</AllowRootChoice>
+							<UpdateOnDataChange>Auto</UpdateOnDataChange>
+							<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+							<ContextMenu name="ДвиженияОснКонтекстноеМеню" id="11"/>
+							<AutoCommandBar name="ДвиженияОснКоманднаяПанель" id="12"/>
+							<ExtendedTooltip name="ДвиженияОснРасширеннаяПодсказка" id="107"/>
+							<SearchStringAddition name="ДвиженияОснСтрокаПоиска" id="108">
+								<AdditionSource>
+									<Item>ДвиженияОсн</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ДвиженияОснСтрокаПоискаКонтекстноеМеню" id="109"/>
+								<ExtendedTooltip name="ДвиженияОснСтрокаПоискаРасширеннаяПодсказка" id="110"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ДвиженияОснСостояниеПросмотра" id="111">
+								<AdditionSource>
+									<Item>ДвиженияОсн</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ДвиженияОснСостояниеПросмотраКонтекстноеМеню" id="112"/>
+								<ExtendedTooltip name="ДвиженияОснСостояниеПросмотраРасширеннаяПодсказка" id="113"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ДвиженияОснУправлениеПоиском" id="114">
+								<AdditionSource>
+									<Item>ДвиженияОсн</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ДвиженияОснУправлениеПоискомКонтекстноеМеню" id="115"/>
+								<ExtendedTooltip name="ДвиженияОснУправлениеПоискомРасширеннаяПодсказка" id="116"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<ColumnGroup name="ДвиженияОснГруппа1" id="70">
+									<ExtendedTooltip name="ДвиженияОснГруппа1РасширеннаяПодсказка" id="117"/>
+									<ChildItems>
+										<LabelField name="ДвиженияОснРегистратор" id="15">
+											<DataPath>~ДвиженияОсн.Регистратор</DataPath>
+											<ContextMenu name="ДвиженияОснРегистраторКонтекстноеМеню" id="16"/>
+											<ExtendedTooltip name="ДвиженияОснРегистраторРасширеннаяПодсказка" id="118"/>
+										</LabelField>
+										<LabelField name="ДвиженияОснНомерСтроки" id="17">
+											<DataPath>~ДвиженияОсн.LineNumber</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>№ строки</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="ДвиженияОснНомерСтрокиКонтекстноеМеню" id="18"/>
+											<ExtendedTooltip name="ДвиженияОснНомерСтрокиРасширеннаяПодсказка" id="120"/>
+										</LabelField>
+										<LabelField name="ДвиженияОснПериодРегистрации" id="13">
+											<DataPath>~ДвиженияОсн.RegistrationPeriod</DataPath>
+											<ContextMenu name="ДвиженияОснПериодРегистрацииКонтекстноеМеню" id="14"/>
+											<ExtendedTooltip name="ДвиженияОснПериодРегистрацииРасширеннаяПодсказка" id="122"/>
+										</LabelField>
+									</ChildItems>
+								</ColumnGroup>
+								<ColumnGroup name="ДвиженияОснГруппа2" id="71">
+									<ExtendedTooltip name="ДвиженияОснГруппа2РасширеннаяПодсказка" id="124"/>
+									<ChildItems>
+										<LabelField name="ДвиженияОснПериодДействия" id="35">
+											<DataPath>~ДвиженияОсн.ActionPeriod</DataPath>
+											<ContextMenu name="ДвиженияОснПериодДействияКонтекстноеМеню" id="36"/>
+											<ExtendedTooltip name="ДвиженияОснПериодДействияРасширеннаяПодсказка" id="125"/>
+										</LabelField>
+										<LabelField name="ДвиженияОснПериодДействияНачало" id="37">
+											<DataPath>~ДвиженияОсн.BegOfActionPeriod</DataPath>
+											<ContextMenu name="ДвиженияОснПериодДействияНачалоКонтекстноеМеню" id="38"/>
+											<ExtendedTooltip name="ДвиженияОснПериодДействияНачалоРасширеннаяПодсказка" id="127"/>
+										</LabelField>
+										<LabelField name="ДвиженияОснПериодДействияКонец" id="39">
+											<DataPath>~ДвиженияОсн.EndOfActionPeriod</DataPath>
+											<ContextMenu name="ДвиженияОснПериодДействияКонецКонтекстноеМеню" id="40"/>
+											<ExtendedTooltip name="ДвиженияОснПериодДействияКонецРасширеннаяПодсказка" id="129"/>
+										</LabelField>
+									</ChildItems>
+								</ColumnGroup>
+								<ColumnGroup name="ДвиженияОснГруппа3" id="72">
+									<ExtendedTooltip name="ДвиженияОснГруппа3РасширеннаяПодсказка" id="131"/>
+									<ChildItems>
+										<LabelField name="ДвиженияОснБазовыйПериодНачало" id="41">
+											<DataPath>~ДвиженияОсн.BegOfBasePeriod</DataPath>
+											<ContextMenu name="ДвиженияОснБазовыйПериодНачалоКонтекстноеМеню" id="42"/>
+											<ExtendedTooltip name="ДвиженияОснБазовыйПериодНачалоРасширеннаяПодсказка" id="132"/>
+										</LabelField>
+										<LabelField name="ДвиженияОснБазовыйПериодКонец" id="43">
+											<DataPath>~ДвиженияОсн.EndOfBasePeriod</DataPath>
+											<ContextMenu name="ДвиженияОснБазовыйПериодКонецКонтекстноеМеню" id="44"/>
+											<ExtendedTooltip name="ДвиженияОснБазовыйПериодКонецРасширеннаяПодсказка" id="134"/>
+										</LabelField>
+									</ChildItems>
+								</ColumnGroup>
+								<ColumnGroup name="ДвиженияОснГруппа4" id="73">
+									<ExtendedTooltip name="ДвиженияОснГруппа4РасширеннаяПодсказка" id="136"/>
+									<ChildItems>
+										<LabelField name="ДвиженияОснВидРасчета" id="19">
+											<DataPath>~ДвиженияОсн.CalculationType</DataPath>
+											<ContextMenu name="ДвиженияОснВидРасчетаКонтекстноеМеню" id="20"/>
+											<ExtendedTooltip name="ДвиженияОснВидРасчетаРасширеннаяПодсказка" id="137"/>
+										</LabelField>
+										<LabelField name="ДвиженияОснПодразделение" id="23">
+											<DataPath>~ДвиженияОсн.Подразделение</DataPath>
+											<ContextMenu name="ДвиженияОснПодразделениеКонтекстноеМеню" id="24"/>
+											<ExtendedTooltip name="ДвиженияОснПодразделениеРасширеннаяПодсказка" id="139"/>
+										</LabelField>
+										<LabelField name="ДвиженияОснСотрудник" id="25">
+											<DataPath>~ДвиженияОсн.Сотрудник</DataPath>
+											<ContextMenu name="ДвиженияОснСотрудникКонтекстноеМеню" id="26"/>
+											<ExtendedTooltip name="ДвиженияОснСотрудникРасширеннаяПодсказка" id="141"/>
+										</LabelField>
+									</ChildItems>
+								</ColumnGroup>
+								<ColumnGroup name="ДвиженияОснГруппа5" id="74">
+									<ExtendedTooltip name="ДвиженияОснГруппа5РасширеннаяПодсказка" id="143"/>
+									<ChildItems>
+										<ColumnGroup name="ДвиженияОснГруппа6" id="79">
+											<Group>Horizontal</Group>
+											<ExtendedTooltip name="ДвиженияОснГруппа6РасширеннаяПодсказка" id="144"/>
+											<ChildItems>
+												<LabelField name="ДвиженияОснРезультат" id="27">
+													<DataPath>~ДвиженияОсн.Результат</DataPath>
+													<ContextMenu name="ДвиженияОснРезультатКонтекстноеМеню" id="28"/>
+													<ExtendedTooltip name="ДвиженияОснРезультатРасширеннаяПодсказка" id="145"/>
+												</LabelField>
+												<LabelField name="ДвиженияОснРазмер" id="31">
+													<DataPath>~ДвиженияОсн.Размер</DataPath>
+													<ContextMenu name="ДвиженияОснРазмерКонтекстноеМеню" id="32"/>
+													<ExtendedTooltip name="ДвиженияОснРазмерРасширеннаяПодсказка" id="147"/>
+												</LabelField>
+											</ChildItems>
+										</ColumnGroup>
+										<ColumnGroup name="ДвиженияОснГруппа7" id="80">
+											<Group>Horizontal</Group>
+											<ExtendedTooltip name="ДвиженияОснГруппа7РасширеннаяПодсказка" id="149"/>
+											<ChildItems>
+												<LabelField name="ДвиженияОснОтработано" id="81">
+													<DataPath>~ДвиженияОсн.График</DataPath>
+													<ContextMenu name="ДвиженияОснОтработаноКонтекстноеМеню" id="82"/>
+													<ExtendedTooltip name="ДвиженияОснОтработаноРасширеннаяПодсказка" id="150"/>
+												</LabelField>
+												<LabelField name="ДвиженияОснГрафик" id="29">
+													<DataPath>~ДвиженияОсн.График</DataPath>
+													<ContextMenu name="ДвиженияОснГрафикКонтекстноеМеню" id="30"/>
+													<ExtendedTooltip name="ДвиженияОснГрафикРасширеннаяПодсказка" id="152"/>
+												</LabelField>
+											</ChildItems>
+										</ColumnGroup>
+									</ChildItems>
+								</ColumnGroup>
+							</ChildItems>
+						</Table>
+						<Table name="ДвиженияДоп" id="45">
+							<CommandBarLocation>None</CommandBarLocation>
+							<RowSelectionMode>Cell</RowSelectionMode>
+							<EnableStartDrag>true</EnableStartDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>ДвиженияДоп</DataPath>
+							<RowPictureDataPath>ДвиженияДоп.DefaultPicture</RowPictureDataPath>
+							<SearchStringLocation>None</SearchStringLocation>
+							<ViewStatusLocation>None</ViewStatusLocation>
+							<SearchControlLocation>None</SearchControlLocation>
+							<AutoRefresh>false</AutoRefresh>
+							<AutoRefreshPeriod>60</AutoRefreshPeriod>
+							<Period>
+								<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+								<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+								<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+							</Period>
+							<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+							<RestoreCurrentRow>false</RestoreCurrentRow>
+							<TopLevelParent xsi:nil="true"/>
+							<ShowRoot>true</ShowRoot>
+							<AllowRootChoice>false</AllowRootChoice>
+							<UpdateOnDataChange>Auto</UpdateOnDataChange>
+							<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+							<ContextMenu name="ДвиженияДопКонтекстноеМеню" id="46"/>
+							<AutoCommandBar name="ДвиженияДопКоманднаяПанель" id="47"/>
+							<ExtendedTooltip name="ДвиженияДопРасширеннаяПодсказка" id="162"/>
+							<SearchStringAddition name="ДвиженияДопСтрокаПоиска" id="163">
+								<AdditionSource>
+									<Item>ДвиженияДоп</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ДвиженияДопСтрокаПоискаКонтекстноеМеню" id="164"/>
+								<ExtendedTooltip name="ДвиженияДопСтрокаПоискаРасширеннаяПодсказка" id="165"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ДвиженияДопСостояниеПросмотра" id="166">
+								<AdditionSource>
+									<Item>ДвиженияДоп</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ДвиженияДопСостояниеПросмотраКонтекстноеМеню" id="167"/>
+								<ExtendedTooltip name="ДвиженияДопСостояниеПросмотраРасширеннаяПодсказка" id="168"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ДвиженияДопУправлениеПоиском" id="169">
+								<AdditionSource>
+									<Item>ДвиженияДоп</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ДвиженияДопУправлениеПоискомКонтекстноеМеню" id="170"/>
+								<ExtendedTooltip name="ДвиженияДопУправлениеПоискомРасширеннаяПодсказка" id="171"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<ColumnGroup name="ДвиженияДопГруппа1" id="75">
+									<ExtendedTooltip name="ДвиженияДопГруппа1РасширеннаяПодсказка" id="172"/>
+									<ChildItems>
+										<LabelField name="ДвиженияДопРегистратор" id="50">
+											<DataPath>~ДвиженияДоп.Регистратор</DataPath>
+											<ContextMenu name="ДвиженияДопРегистраторКонтекстноеМеню" id="51"/>
+											<ExtendedTooltip name="ДвиженияДопРегистраторРасширеннаяПодсказка" id="173"/>
+										</LabelField>
+										<LabelField name="ДвиженияДопНомерСтроки" id="52">
+											<DataPath>~ДвиженияДоп.LineNumber</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>№ строки</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="ДвиженияДопНомерСтрокиКонтекстноеМеню" id="53"/>
+											<ExtendedTooltip name="ДвиженияДопНомерСтрокиРасширеннаяПодсказка" id="175"/>
+										</LabelField>
+										<LabelField name="ДвиженияДопПериодРегистрации" id="48">
+											<DataPath>~ДвиженияДоп.RegistrationPeriod</DataPath>
+											<ContextMenu name="ДвиженияДопПериодРегистрацииКонтекстноеМеню" id="49"/>
+											<ExtendedTooltip name="ДвиженияДопПериодРегистрацииРасширеннаяПодсказка" id="177"/>
+										</LabelField>
+									</ChildItems>
+								</ColumnGroup>
+								<ColumnGroup name="ДвиженияДопГруппа2" id="76">
+									<ExtendedTooltip name="ДвиженияДопГруппа2РасширеннаяПодсказка" id="179"/>
+									<ChildItems>
+										<LabelField name="ДвиженияДопБазовыйПериодНачало" id="66">
+											<DataPath>~ДвиженияДоп.BegOfBasePeriod</DataPath>
+											<ContextMenu name="ДвиженияДопБазовыйПериодНачалоКонтекстноеМеню" id="67"/>
+											<ExtendedTooltip name="ДвиженияДопБазовыйПериодНачалоРасширеннаяПодсказка" id="180"/>
+										</LabelField>
+										<LabelField name="ДвиженияДопБазовыйПериодКонец" id="68">
+											<DataPath>~ДвиженияДоп.EndOfBasePeriod</DataPath>
+											<ContextMenu name="ДвиженияДопБазовыйПериодКонецКонтекстноеМеню" id="69"/>
+											<ExtendedTooltip name="ДвиженияДопБазовыйПериодКонецРасширеннаяПодсказка" id="182"/>
+										</LabelField>
+									</ChildItems>
+								</ColumnGroup>
+								<ColumnGroup name="ДвиженияДопГруппа3" id="77">
+									<ExtendedTooltip name="ДвиженияДопГруппа3РасширеннаяПодсказка" id="184"/>
+									<ChildItems>
+										<LabelField name="ДвиженияДопВидРасчета" id="54">
+											<DataPath>~ДвиженияДоп.CalculationType</DataPath>
+											<ContextMenu name="ДвиженияДопВидРасчетаКонтекстноеМеню" id="55"/>
+											<ExtendedTooltip name="ДвиженияДопВидРасчетаРасширеннаяПодсказка" id="185"/>
+										</LabelField>
+										<LabelField name="ДвиженияДопПодразделение" id="58">
+											<DataPath>~ДвиженияДоп.Подразделение</DataPath>
+											<ContextMenu name="ДвиженияДопПодразделениеКонтекстноеМеню" id="59"/>
+											<ExtendedTooltip name="ДвиженияДопПодразделениеРасширеннаяПодсказка" id="187"/>
+										</LabelField>
+										<LabelField name="ДвиженияДопСотрудник" id="60">
+											<DataPath>~ДвиженияДоп.Сотрудник</DataPath>
+											<ContextMenu name="ДвиженияДопСотрудникКонтекстноеМеню" id="61"/>
+											<ExtendedTooltip name="ДвиженияДопСотрудникРасширеннаяПодсказка" id="189"/>
+										</LabelField>
+									</ChildItems>
+								</ColumnGroup>
+								<ColumnGroup name="ДвиженияДопГруппа4" id="78">
+									<ExtendedTooltip name="ДвиженияДопГруппа4РасширеннаяПодсказка" id="191"/>
+									<ChildItems>
+										<LabelField name="ДвиженияДопРезультат" id="62">
+											<DataPath>~ДвиженияДоп.Результат</DataPath>
+											<ContextMenu name="ДвиженияДопРезультатКонтекстноеМеню" id="63"/>
+											<ExtendedTooltip name="ДвиженияДопРезультатРасширеннаяПодсказка" id="192"/>
+										</LabelField>
+										<LabelField name="ДвиженияДопРазмер" id="64">
+											<DataPath>~ДвиженияДоп.Размер</DataPath>
+											<ContextMenu name="ДвиженияДопРазмерКонтекстноеМеню" id="65"/>
+											<ExtendedTooltip name="ДвиженияДопРазмерРасширеннаяПодсказка" id="194"/>
+										</LabelField>
+									</ChildItems>
+								</ColumnGroup>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Список" id="1">
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>false</ManualQuery>
+				<DynamicDataRead>true</DynamicDataRead>
+				<MainTable>Document.НачислениеЗарплаты</MainTable>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+		<Attribute name="ДвиженияОсн" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Движения осн</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>true</ManualQuery>
+				<DynamicDataRead>true</DynamicDataRead>
+				<QueryText>ВЫБРАТЬ
+	РегистрРасчетаОсновныеНачисления.ПериодРегистрации,
+	РегистрРасчетаОсновныеНачисления.Регистратор КАК Регистратор,
+	РегистрРасчетаОсновныеНачисления.НомерСтроки,
+	РегистрРасчетаОсновныеНачисления.ВидРасчета,
+	РегистрРасчетаОсновныеНачисления.ПериодДействия,
+	РегистрРасчетаОсновныеНачисления.ПериодДействияНачало,
+	РегистрРасчетаОсновныеНачисления.ПериодДействияКонец,
+	РегистрРасчетаОсновныеНачисления.БазовыйПериодНачало,
+	РегистрРасчетаОсновныеНачисления.БазовыйПериодКонец,
+	РегистрРасчетаОсновныеНачисления.Активность,
+	РегистрРасчетаОсновныеНачисления.Сторно,
+	РегистрРасчетаОсновныеНачисления.Подразделение,
+	РегистрРасчетаОсновныеНачисления.Сотрудник,
+	РегистрРасчетаОсновныеНачисления.Результат,
+	РегистрРасчетаОсновныеНачисления.График,
+	РегистрРасчетаОсновныеНачисления.Размер,
+	РегистрРасчетаОсновныеНачисления.Отработано
+ИЗ
+	РегистрРасчета.ОсновныеНачисления КАК РегистрРасчетаОсновныеНачисления
+ГДЕ
+	РегистрРасчетаОсновныеНачисления.Регистратор = &amp;Регистратор</QueryText>
+				<MainTable>1:8a464c8a-fb2e-4dfa-a406-aaf072dca1d5</MainTable>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+		<Attribute name="ДвиженияДоп" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Движения доп</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>true</ManualQuery>
+				<DynamicDataRead>true</DynamicDataRead>
+				<QueryText>ВЫБРАТЬ
+	РегистрРасчетаДополнительныеНачисления.ПериодРегистрации,
+	РегистрРасчетаДополнительныеНачисления.Регистратор КАК Регистратор,
+	РегистрРасчетаДополнительныеНачисления.НомерСтроки,
+	РегистрРасчетаДополнительныеНачисления.ВидРасчета,
+	РегистрРасчетаДополнительныеНачисления.БазовыйПериодНачало,
+	РегистрРасчетаДополнительныеНачисления.БазовыйПериодКонец,
+	РегистрРасчетаДополнительныеНачисления.Активность,
+	РегистрРасчетаДополнительныеНачисления.Сторно,
+	РегистрРасчетаДополнительныеНачисления.Подразделение,
+	РегистрРасчетаДополнительныеНачисления.Сотрудник,
+	РегистрРасчетаДополнительныеНачисления.Результат,
+	РегистрРасчетаДополнительныеНачисления.Размер
+ИЗ
+	РегистрРасчета.ДополнительныеНачисления КАК РегистрРасчетаДополнительныеНачисления
+ГДЕ
+	РегистрРасчетаДополнительныеНачисления.Регистратор = &amp;Регистратор</QueryText>
+				<MainTable>1:06412d87-8d77-42cc-9bec-303d573b83c9</MainTable>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+	</Attributes>
+</Form>

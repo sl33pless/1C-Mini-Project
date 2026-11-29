@@ -1,0 +1,157 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="ChartOfAccountsPredefinedItems" version="2.21">
+	<Item id="1ecf59cd-7c7c-4541-b1cc-9ed647199a80">
+		<Name>Активы</Name>
+		<Code>01. </Code>
+		<Description>Активы</Description>
+		<AccountType>Active</AccountType>
+		<OffBalance>false</OffBalance>
+		<Order>01</Order>
+		<AccountingFlags/>
+		<ExtDimensionTypes/>
+		<ChildItems>
+			<Item id="346cc3c7-103a-4d25-bf9b-1c681e78c3d6">
+				<Name>Касса</Name>
+				<Code>01.01</Code>
+				<Description>Касса</Description>
+				<AccountType>Active</AccountType>
+				<OffBalance>false</OffBalance>
+				<Order>01.01</Order>
+				<AccountingFlags/>
+				<ExtDimensionTypes/>
+			</Item>
+			<Item id="d3dcdaa6-379d-4332-b22c-15854abc0e36">
+				<Name>Товары</Name>
+				<Code>01.02</Code>
+				<Description>Товары</Description>
+				<AccountType>Active</AccountType>
+				<OffBalance>false</OffBalance>
+				<Order>01.02</Order>
+				<AccountingFlags/>
+				<ExtDimensionTypes/>
+			</Item>
+			<Item id="d45d7407-e00d-405b-883f-6a7803ab2a04">
+				<Name>ТоварыВПути</Name>
+				<Code>01.03</Code>
+				<Description>Товары в пути</Description>
+				<AccountType>Active</AccountType>
+				<OffBalance>false</OffBalance>
+				<Order>01.03</Order>
+				<AccountingFlags/>
+				<ExtDimensionTypes/>
+			</Item>
+			<Item id="3a108e87-0900-4891-9ac2-a0fef7c1e9d8">
+				<Name>Покупатели</Name>
+				<Code>01.04</Code>
+				<Description>Покупатели</Description>
+				<AccountType>ActivePassive</AccountType>
+				<OffBalance>false</OffBalance>
+				<Order>01.04</Order>
+				<AccountingFlags/>
+				<ExtDimensionTypes/>
+			</Item>
+			<Item id="eb9d2fda-19b5-4e64-b04a-a89a5b7c55dc">
+				<Name>ОсновноеПроизводство</Name>
+				<Code>01.05</Code>
+				<Description>Основное производство</Description>
+				<AccountType>Active</AccountType>
+				<OffBalance>false</OffBalance>
+				<Order>01.05</Order>
+				<AccountingFlags/>
+				<ExtDimensionTypes/>
+			</Item>
+			<Item id="62313e5e-bbfa-405f-ab11-dd36b512d404">
+				<Name>ОбщехозяйственныеЗатраты</Name>
+				<Code>01.06</Code>
+				<Description>Общехозяйственные затраты</Description>
+				<AccountType>Active</AccountType>
+				<OffBalance>false</OffBalance>
+				<Order>01.06</Order>
+				<AccountingFlags/>
+				<ExtDimensionTypes/>
+			</Item>
+			<Item id="599850ab-c19a-424f-b0b5-47cb77c464f6">
+				<Name>КредитыИЗаймыВыданные</Name>
+				<Code>01.07</Code>
+				<Description>Кредиты и займы выданные</Description>
+				<AccountType>Active</AccountType>
+				<OffBalance>false</OffBalance>
+				<Order>01.07</Order>
+				<AccountingFlags/>
+				<ExtDimensionTypes/>
+			</Item>
+			<Item id="dbb2d53f-921f-4950-acd7-f58cd7deb21b">
+				<Name>Материалы</Name>
+				<Code>01.08</Code>
+				<Description>Материалы</Description>
+				<AccountType>Active</AccountType>
+				<OffBalance>false</OffBalance>
+				<Order>01.08</Order>
+				<AccountingFlags/>
+				<ExtDimensionTypes/>
+			</Item>
+		</ChildItems>
+	</Item>
+	<Item id="267b8ea5-0794-46a9-99be-f2cc0401aabf">
+		<Name>Обязательства</Name>
+		<Code>02. </Code>
+		<Description>Обязательства</Description>
+		<AccountType>Passive</AccountType>
+		<OffBalance>false</OffBalance>
+		<Order>02</Order>
+		<AccountingFlags/>
+		<ExtDimensionTypes/>
+		<ChildItems>
+			<Item id="3f3ef9ab-bd80-4500-acdb-d1650be906ef">
+				<Name>Сотрудники</Name>
+				<Code>02.01</Code>
+				<Description>Сотрудники</Description>
+				<AccountType>ActivePassive</AccountType>
+				<OffBalance>false</OffBalance>
+				<Order>02.01</Order>
+				<AccountingFlags/>
+				<ExtDimensionTypes/>
+			</Item>
+			<Item id="94f2af88-b791-444b-a33a-e37e7cb1edfd">
+				<Name>Поставщики</Name>
+				<Code>02.02</Code>
+				<Description>Поставщики</Description>
+				<AccountType>ActivePassive</AccountType>
+				<OffBalance>false</OffBalance>
+				<Order>02.02</Order>
+				<AccountingFlags/>
+				<ExtDimensionTypes/>
+			</Item>
+			<Item id="95755e4d-b479-482a-8817-3218c25df481">
+				<Name>КредитыИЗаймыПолученные</Name>
+				<Code>02.03</Code>
+				<Description>Кредиты и займы полученные</Description>
+				<AccountType>Passive</AccountType>
+				<OffBalance>false</OffBalance>
+				<Order>02.03</Order>
+				<AccountingFlags/>
+				<ExtDimensionTypes/>
+			</Item>
+			<Item id="b101ac7d-c2f8-479e-b094-532103bb0ce8">
+				<Name>Налоги</Name>
+				<Code>02.04</Code>
+				<Description>Налоги</Description>
+				<AccountType>Passive</AccountType>
+				<OffBalance>false</OffBalance>
+				<Order>02.04</Order>
+				<AccountingFlags/>
+				<ExtDimensionTypes/>
+			</Item>
+		</ChildItems>
+	</Item>
+	<Item id="b8d32161-548c-4460-83b2-6a5d1f68743c">
+		<Name>ПрибылиУбытки</Name>
+		<Code>03</Code>
+		<Description>Прибыли и убытки</Description>
+		<AccountType>ActivePassive</AccountType>
+		<OffBalance>false</OffBalance>
+		<Order>03</Order>
+		<AccountingFlags/>
+		<ExtDimensionTypes/>
+	</Item>
+</PredefinedData>

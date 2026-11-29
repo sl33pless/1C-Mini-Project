@@ -1,0 +1,269 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<WindowOpeningMode>DontBlock</WindowOpeningMode>
+	<Group>Vertical</Group>
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<UsualGroup name="Группа1" id="84">
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="85"/>
+			<ChildItems>
+				<InputField name="Номер" id="1">
+					<DataPath>Объект.Number</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
+					<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+				</InputField>
+				<InputField name="Дата" id="4">
+					<DataPath>Объект.Date</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
+					<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+					<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<Pages name="Страницы" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Страницы</v8:content>
+				</v8:item>
+			</Title>
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="СтраницыРасширеннаяПодсказка" id="11"/>
+			<ChildItems>
+				<Page name="ГруппаСписокТоваров" id="12">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Список товаров</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Vertical</Group>
+					<ExtendedTooltip name="ГруппаСписокТоваровРасширеннаяПодсказка" id="13"/>
+					<ChildItems>
+						<Table name="СписокТоваров" id="14">
+							<Representation>List</Representation>
+							<RowSelectionMode>Cell</RowSelectionMode>
+							<Footer>true</Footer>
+							<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.СписокТоваров</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="СписокТоваровКонтекстноеМеню" id="15"/>
+							<AutoCommandBar name="СписокТоваровКоманднаяПанель" id="16"/>
+							<ExtendedTooltip name="СписокТоваровРасширеннаяПодсказка" id="17"/>
+							<SearchStringAddition name="СписокТоваровСтрокаПоиска" id="18">
+								<AdditionSource>
+									<Item>СписокТоваров</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СписокТоваровСтрокаПоискаКонтекстноеМеню" id="21"/>
+								<ExtendedTooltip name="СписокТоваровСтрокаПоискаРасширеннаяПодсказка" id="22"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="СписокТоваровСостояниеПросмотра" id="23">
+								<AdditionSource>
+									<Item>СписокТоваров</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СписокТоваровСостояниеПросмотраКонтекстноеМеню" id="26"/>
+								<ExtendedTooltip name="СписокТоваровСостояниеПросмотраРасширеннаяПодсказка" id="27"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="СписокТоваровУправлениеПоиском" id="28">
+								<AdditionSource>
+									<Item>СписокТоваров</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="СписокТоваровУправлениеПоискомКонтекстноеМеню" id="31"/>
+								<ExtendedTooltip name="СписокТоваровУправлениеПоискомРасширеннаяПодсказка" id="32"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="СписокТоваровНомерСтроки" id="33">
+									<DataPath>Объект.СписокТоваров.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<ContextMenu name="СписокТоваровНомерСтрокиКонтекстноеМеню" id="34"/>
+									<ExtendedTooltip name="СписокТоваровНомерСтрокиРасширеннаяПодсказка" id="35"/>
+								</LabelField>
+								<InputField name="СписокТоваровНоменклатура" id="36">
+									<DataPath>Объект.СписокТоваров.Номенклатура</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<ContextMenu name="СписокТоваровНоменклатураКонтекстноеМеню" id="37"/>
+									<ExtendedTooltip name="СписокТоваровНоменклатураРасширеннаяПодсказка" id="38"/>
+								</InputField>
+								<InputField name="СписокТоваровКоличество" id="39">
+									<DataPath>Объект.СписокТоваров.Количество</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<ContextMenu name="СписокТоваровКоличествоКонтекстноеМеню" id="40"/>
+									<ExtendedTooltip name="СписокТоваровКоличествоРасширеннаяПодсказка" id="41"/>
+									<Events>
+										<Event name="OnChange">СписокТоваровКоличествоПриИзменении</Event>
+									</Events>
+								</InputField>
+								<InputField name="СписокТоваровЦена" id="42">
+									<DataPath>Объект.СписокТоваров.Цена</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<FooterText>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Итого:</v8:content>
+										</v8:item>
+									</FooterText>
+									<FooterHorizontalAlign>Right</FooterHorizontalAlign>
+									<AutoEditMode>true</AutoEditMode>
+									<ContextMenu name="СписокТоваровЦенаКонтекстноеМеню" id="43"/>
+									<ExtendedTooltip name="СписокТоваровЦенаРасширеннаяПодсказка" id="44"/>
+									<Events>
+										<Event name="OnChange">СписокТоваровЦенаПриИзменении</Event>
+									</Events>
+								</InputField>
+								<InputField name="СписокТоваровСумма" id="45">
+									<DataPath>Объект.СписокТоваров.Сумма</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<FooterDataPath>Объект.СписокТоваров.TotalСумма</FooterDataPath>
+									<AutoEditMode>true</AutoEditMode>
+									<ContextMenu name="СписокТоваровСуммаКонтекстноеМеню" id="46"/>
+									<ExtendedTooltip name="СписокТоваровСуммаРасширеннаяПодсказка" id="47"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаСписокУслуг" id="48">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Список услуг</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Vertical</Group>
+					<ExtendedTooltip name="ГруппаСписокУслугРасширеннаяПодсказка" id="49"/>
+					<ChildItems>
+						<Table name="СписокУслуг" id="50">
+							<Representation>List</Representation>
+							<RowSelectionMode>Cell</RowSelectionMode>
+							<Footer>true</Footer>
+							<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.СписокУслуг</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="СписокУслугКонтекстноеМеню" id="51"/>
+							<AutoCommandBar name="СписокУслугКоманднаяПанель" id="52"/>
+							<ExtendedTooltip name="СписокУслугРасширеннаяПодсказка" id="53"/>
+							<SearchStringAddition name="СписокУслугСтрокаПоиска" id="54">
+								<AdditionSource>
+									<Item>СписокУслуг</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СписокУслугСтрокаПоискаКонтекстноеМеню" id="57"/>
+								<ExtendedTooltip name="СписокУслугСтрокаПоискаРасширеннаяПодсказка" id="58"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="СписокУслугСостояниеПросмотра" id="59">
+								<AdditionSource>
+									<Item>СписокУслуг</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СписокУслугСостояниеПросмотраКонтекстноеМеню" id="62"/>
+								<ExtendedTooltip name="СписокУслугСостояниеПросмотраРасширеннаяПодсказка" id="63"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="СписокУслугУправлениеПоиском" id="64">
+								<AdditionSource>
+									<Item>СписокУслуг</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="СписокУслугУправлениеПоискомКонтекстноеМеню" id="67"/>
+								<ExtendedTooltip name="СписокУслугУправлениеПоискомРасширеннаяПодсказка" id="68"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="СписокУслугНомерСтроки" id="69">
+									<DataPath>Объект.СписокУслуг.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<ContextMenu name="СписокУслугНомерСтрокиКонтекстноеМеню" id="70"/>
+									<ExtendedTooltip name="СписокУслугНомерСтрокиРасширеннаяПодсказка" id="71"/>
+								</LabelField>
+								<InputField name="СписокУслугНоменклатура" id="72">
+									<DataPath>Объект.СписокУслуг.Номенклатура</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<ContextMenu name="СписокУслугНоменклатураКонтекстноеМеню" id="73"/>
+									<ExtendedTooltip name="СписокУслугНоменклатураРасширеннаяПодсказка" id="74"/>
+								</InputField>
+								<InputField name="СписокУслугКоличество" id="75">
+									<DataPath>Объект.СписокУслуг.Количество</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<ContextMenu name="СписокУслугКоличествоКонтекстноеМеню" id="76"/>
+									<ExtendedTooltip name="СписокУслугКоличествоРасширеннаяПодсказка" id="77"/>
+									<Events>
+										<Event name="OnChange">СписокУслугКоличествоПриИзменении</Event>
+									</Events>
+								</InputField>
+								<InputField name="СписокУслугЦена" id="78">
+									<DataPath>Объект.СписокУслуг.Цена</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<FooterText>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Итого:</v8:content>
+										</v8:item>
+									</FooterText>
+									<FooterHorizontalAlign>Right</FooterHorizontalAlign>
+									<AutoEditMode>true</AutoEditMode>
+									<ContextMenu name="СписокУслугЦенаКонтекстноеМеню" id="79"/>
+									<ExtendedTooltip name="СписокУслугЦенаРасширеннаяПодсказка" id="80"/>
+									<Events>
+										<Event name="OnChange">СписокУслугЦенаПриИзменении</Event>
+									</Events>
+								</InputField>
+								<InputField name="СписокУслугСумма" id="81">
+									<DataPath>Объект.СписокУслуг.Сумма</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<FooterDataPath>Объект.СписокУслуг.TotalСумма</FooterDataPath>
+									<AutoEditMode>true</AutoEditMode>
+									<ContextMenu name="СписокУслугСуммаКонтекстноеМеню" id="82"/>
+									<ExtendedTooltip name="СписокУслугСуммаРасширеннаяПодсказка" id="83"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+		<LabelField name="СуммаПоДокументу" id="7">
+			<DataPath>Объект.СуммаПоДокументу</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<AutoEditMode>true</AutoEditMode>
+			<Font ref="sys:DefaultGUIFont" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+			<ContextMenu name="СуммаПоДокументуКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="СуммаПоДокументуРасширеннаяПодсказка" id="9"/>
+		</LabelField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.РасходнаяНакладная</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+		</Attribute>
+	</Attributes>
+</Form>
